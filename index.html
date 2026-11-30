@@ -1,0 +1,530 @@
+<!-----------------------------------------------------------------------------------------------------------|
+| NOMBRE    :  DANNY JOSE JIMENEZ GUTIERREZ                                                                  |
+| CEDULA    :  16.029.567                                                                                    |
+| TELEFONO  :  0424-281-44-55                                                                                |
+| CORREO    :  DENNALY88@GMAIL.COM                                                                           |
+|------------------------------------------------------------------------------------------------------------|
+|  CURSO    : JAVASCRIPT                                                                                     |
+|  DESARROLLADOR WEB                                                                                         |
+|  MIRANDA , CUA  2026                                                                                       |
+------------------------------------------------------------------------------------------------------------>
+
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>JavaScripts | Danny Jimenez</title>
+  <meta name="description" content="JavaScripts | Danny Jimenez"/>
+  <link rel="icon" type="image/png" href="assets/img/images.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter+Tight:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container container--wide">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span>
+        <div class="nav-links" role="navigation">
+          <a href="index.html">Inicio</a>
+          <a href="sintaxis.html">Sintaxis</a>
+          <a href="operadores.html">Operadores</a>
+          <a href="condicionales.html">Condicionales</a>
+          <a href="ciclos.html">Ciclos</a>
+          <a href="funciones.html">Funciones</a>
+          <a href="colecciones.html">Colecciones de datos</a>
+          </div>
+        <div class="nav-cta-row">
+          <a href="temario.html" class="btn btn--ghost btn--lg">Temario
+            <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span aria-hidden="true"></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!----------------------------------------- PRIMERA PARTE ------------------------------------------------------------------------>
+    <section class="hero">
+      <div class="container container--wide">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Cúa · Venezuela · 2026</span>
+            <h4 class="hero-headline">
+              CREAMOS<br/>
+              <span class="lime">CÓDIGO,</span> NO<br/>
+              SOLO <span class="slash">/</span> TEORÍA.
+            </h4>
+            <p class="hero-sub">
+              <strong>JavaScripts</strong> — Curso completo de JavaScript de cero a experto siguiendo la ruta de aprendizaje, ejercicios prácticos y proyectos reales realizados por Danny Jiménez.
+            </p>
+
+            <div class="hero-cta-row">
+              <a class="btn btn--ghost btn--lg" href="work.html">Ver lecciones
+                <svg class="arrow" width="16" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn--ghost btn--lg" href="services.html">Temario del curso</a>
+            </div>
+            <div class="hero-meta">
+              <span><strong>ES6+</strong> · JavaScript moderno</span>
+              <span aria-hidden="true">·</span>
+              <span><strong>DOM</strong> · Eventos y web</span>
+              <span aria-hidden="true">·</span>
+              <span><strong>Async</strong> · APIs y proyectos</span>
+            </div>
+          </div>
+
+          <div class="hero-media reveal">
+            <div class="hero-slider" id="heroSlider">
+              <img src="assets/img/fondo.png" alt="Módulo 1 del curso de JavaScript" class="slide active"
+                   data-modulo="Módulo 01" data-titulo="JS · De Cero a Experto" data-extra="ES6+ · DOM · Arrays · Async/Await" />
+              <img src="assets/img/fondo2.jpg" alt="Módulo 2 del curso de JavaScript" class="slide"
+                   data-modulo="Módulo 02" data-titulo="Operadores" data-extra="Aritméticos · Lógicos · Comparación" />
+              <img src="assets/img/fondo3.png" alt="Módulo 3 del curso de JavaScript" class="slide"
+                   data-modulo="Módulo 03" data-titulo="Condicionales" data-extra="If / Else · Switch · Ternario" />
+              <img src="assets/img/fondo4.png" alt="Módulo 4 del curso de JavaScript" class="slide"
+                   data-modulo="Módulo 04" data-titulo="Ciclos y Bucles" data-extra="For · While · Do While · ForEach" />
+              <img src="assets/img/fondo6.jpg" alt="Módulo 5 del curso de JavaScript" class="slide"
+                   data-modulo="Módulo 05" data-titulo="Funciones" data-extra="Arrow Functions · Parámetros · Scope" />
+              <img src="assets/img/fondo8.jpg" alt="Módulo 6 del curso de JavaScript" class="slide"
+                   data-modulo="Módulo 06" data-titulo="Colecciones de Datos" data-extra="Arrays · map · filter · reduce" />
+            </div>
+
+            <div class="floating-tag ft-top">
+              <span class="pill" id="tagModulo">Módulo 01</span>
+              <span id="tagTitulo">JS · De Cero a Experto</span>
+            </div>
+            <div class="floating-tag ft-bottom" id="tagExtra">
+              ES6+ · DOM · Arrays · Async/Await
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-strip">
+          <div class="stat-cell">
+            <div class="stat-num"><span class="lime">0</span>→100</div>
+            <div class="stat-label">Ruta de cero a experto</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num">100<span class="lime">%</span></div>
+            <div class="stat-label">Código práctico real</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num">ES6<span class="lime">+</span></div>
+            <div class="stat-label">Estándar moderno</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num">20<span class="lime">26</span></div>
+            <div class="stat-label">Repositorio actualizado</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!----------------------------------------- FIN PRIMERA PARTE -------------------------------------------------------------------->
+
+
+    <!----------------------------------------- SEGUNDA PARTE ------------------------------------------------------------------------>
+    <section id="modulos">
+      <div class="container container--wide">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Ruta de aprendizaje · 2026</span>
+            <h2>Siete módulos<br/>de cero a experto.</h2>
+          </div>
+          <p class="lede">
+            Cada bloque está estructurado con teoría directa, ejercicios en consola y retos prácticos. Haz clic en cualquier módulo para revisar el código fuente y las lecciones paso a paso.
+          </p>
+        </div>
+
+        <div class="work-grid modulos-grid">
+          <!-- Módulo 01 -->
+          <a class="work-item mod-card reveal" href="work.html">
+            <div class="wm">
+              <img src="assets/img/fondo.png" alt="Código fuente de fundamentos y sintaxis básica de JavaScript" />
+              <span class="wm-pill">Fundamentos</span>
+              <span class="wm-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <div class="wm-title">01 · Sintaxis y Variables</div>
+                <div class="wm-cap">Comentarios · Tipos de datos · let, const y objetos</div>
+              </div>
+              <div class="wm-cap">Mód. 01</div>
+            </div>
+          </a>
+
+          <!-- Módulo 02 -->
+          <a class="work-item mod-card reveal" href="studio.html">
+            <div class="wm">
+              <img src="assets/img/fondo2.jpg" alt="Expresiones matemáticas y operadores lógicos en JavaScript" />
+              <span class="wm-pill">Lógica</span>
+              <span class="wm-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <div class="wm-title">02 · Operadores</div>
+                <div class="wm-cap">Aritméticos · Lógicos · Comparación</div>
+              </div>
+              <div class="wm-cap">Mód. 02</div>
+            </div>
+          </a>
+
+          <!-- Módulo 03 -->
+          <a class="work-item mod-card reveal" href="services.html">
+            <div class="wm">
+              <img src="assets/img/fondo3.png" alt="Estructuras de control condicionales if, else y switch" />
+              <span class="wm-pill">Control</span>
+              <span class="wm-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <div class="wm-title">03 · Condicionales</div>
+                <div class="wm-cap">If / Else · Switch · Operador ternario</div>
+              </div>
+              <div class="wm-cap">Mód. 03</div>
+            </div>
+          </a>
+
+          <!-- Módulo 04 -->
+          <a class="work-item mod-card reveal" href="contact.html">
+            <div class="wm">
+              <img src="assets/img/fondo8.jpg" alt="Bucles e iteraciones en consola con JavaScript" />
+              <span class="wm-pill">Iteración</span>
+              <span class="wm-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <div class="wm-title">04 · Ciclos y Bucles</div>
+                <div class="wm-cap">For · While · Do While · ForEach</div>
+              </div>
+              <div class="wm-cap">Mód. 04</div>
+            </div>
+          </a>
+
+          <!-- Módulo 05 -->
+          <a class="work-item mod-card reveal" href="contact.html">
+            <div class="wm">
+              <img src="assets/img/fondo5.png" alt="Funciones declarativas, flecha y callbacks en ES6" />
+              <span class="wm-pill">Modularidad</span>
+              <span class="wm-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <div class="wm-title">05 · Funciones</div>
+                <div class="wm-cap">Arrow Functions · Parámetros · Scope</div>
+              </div>
+              <div class="wm-cap">Mód. 05</div>
+            </div>
+          </a>
+
+          <!-- Módulo 06 -->
+          <a class="work-item mod-card reveal" href="contact.html">
+            <div class="wm">
+              <img src="assets/img/fondo6.jpg" alt="Arrays, objetos, Map y Set en JavaScript moderno" />
+              <span class="wm-pill">Estructuras</span>
+              <span class="wm-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <div class="wm-title">06 · Colecciones de Datos</div>
+                <div class="wm-cap">Arrays · Métodos map/filter/reduce · Objetos</div>
+              </div>
+              <div class="wm-cap">Mód. 06</div>
+            </div>
+          </a>
+
+          <!-- Módulo 07 -->
+          <a class="work-item mod-card mod-card--full reveal" href="work.html">
+            <div class="wm">
+              <img src="assets/img/fondo.png" alt="Manipulación del DOM, eventos y proyecto final" />
+              <span class="wm-pill">Proyecto</span>
+              <span class="wm-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <div class="work-meta">
+              <div>
+                <div class="wm-title">07 · DOM y Async</div>
+                <div class="wm-cap">Eventos · Fetch API · Práctica final</div>
+              </div>
+              <div class="wm-cap">Mód. 07</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="center-row" style="margin-top: var(--space-7); justify-content: center;">
+          <a class="btn btn--ghost btn--lg" href="work.html">Explorar todo el temario
+            <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!----------------------------------------- FIN SEGUNDA PARTE -------------------------------------------------------------------->
+
+
+    <!----------------------------------------- TERCERA PARTE ------------------------------------------------------------------------>
+    <section class="snug" id="metodologia">
+      <div class="container container--wide">
+        <div class="split">
+          <div class="split-text">
+            <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Metodología de estudio</span>
+            <h2>De la primera<br/>línea al proyecto.</h2>
+            <p>
+              Aprender JavaScript de verdad ocurre escribiendo código y depurando errores reales, no solo viendo diapositivas. Cada tema avanza desde la regla básica hasta un ejercicio práctico en consola o en el navegador, construyendo criterio técnico paso a paso.
+            </p>
+            <ul class="split-fact-list">
+              <li><b>Paso 01</b><span>Concepto — regla del lenguaje y casos de uso</span></li>
+              <li><b>Paso 02</b><span>Sintaxis — ejemplos claros con let, const y funciones</span></li>
+              <li><b>Paso 03</b><span>Práctica — ejercicios guiados y pruebas en consola</span></li>
+              <li><b>Paso 04</b><span>Depuración — lectura de errores y lógica limpia</span></li>
+              <li><b>Paso 05</b><span>Integración — DOM, eventos, arrays y asincronía</span></li>
+              <li><b>Paso 06</b><span>Proyecto — aplicación funcional y código ordenado</span></li>
+            </ul>
+            <a class="btn btn--ghost" href="services.html">Ver temario completo
+              <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="split-img">
+            <img src="assets/img/fondo3.png" alt="Práctica de código, lógica y ejercicios del curso de JavaScript de Danny Jiménez" />
+            <span class="ft-corner">Ruta JS · Práctica</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!----------------------------------------- FIN TERCERA PARTE -------------------------------------------------------------------->
+
+
+    <!----------------------------------------- CUARTA PARTE ------------------------------------------------------------------------->
+    <section class="compact" id="ecosistema-js">
+      <div class="container container--wide">
+        <div class="press-strip js-strip">
+          <div>
+            <span class="label">Ecosistema JS</span>
+            <p class="mono" style="margin-top: 6px; color: var(--fg-soft);">Frameworks y entorno · 2026</p>
+          </div>
+
+          <div class="marquee-viewport" aria-label="Frameworks y librerías de JavaScript">
+            <div class="marquee-track">
+
+              <!-- Grupo 1 -->
+              <div class="marquee-group">
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/><path d="M9.5 15V9l5 6V9"/></svg>
+                  <span>Node.js</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="9.5" ry="4"/><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(120 12 12)"/></svg>
+                  <span>React</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2.5L3.5 5.6l1.4 11.8L12 21.5l7.1-4.1 1.4-11.8L12 2.5z"/><path d="M8.5 15L12 7.5 15.5 15M9.8 12.6h4.4"/></svg>
+                  <span>Angular</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 5h4.2L12 14.5 16.8 5H21L12 20.5 3 5z"/><path d="M7.5 5L12 13l4.5-8"/></svg>
+                  <span>Vue.js</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8.5 16V8l7.5 9.5V8"/></svg>
+                  <span>Next.js</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 5.5a5 5 0 00-7.2-.8l-4 3a5 5 0 00-1.2 6.8 5 5 0 001.6 1.5"/><path d="M6.5 18.5a5 5 0 007.2.8l4-3a5 5 0 001.2-6.8 5 5 0 00-1.6-1.5"/></svg>
+                  <span>Svelte</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10M14 10h3"/></svg>
+                  <span>Express</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 9h6M10 9v8M14.5 16.5c.6.4 1.3.6 2 .6 1.2 0 2-.6 2-1.5 0-1-.9-1.4-2-1.8-1-.3-1.8-.8-1.8-1.7 0-.9.8-1.5 1.8-1.5.7 0 1.3.2 1.8.5"/></svg>
+                  <span>TypeScript</span>
+                </div>
+              </div>
+
+              <!-- Grupo 2 (duplicado para bucle infinito sin corte) -->
+              <div class="marquee-group" aria-hidden="true">
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/><path d="M9.5 15V9l5 6V9"/></svg>
+                  <span>Node.js</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="9.5" ry="4"/><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(120 12 12)"/></svg>
+                  <span>React</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.5L3.5 5.6l1.4 11.8L12 21.5l7.1-4.1 1.4-11.8L12 2.5z"/><path d="M8.5 15L12 7.5 15.5 15M9.8 12.6h4.4"/></svg>
+                  <span>Angular</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h4.2L12 14.5 16.8 5H21L12 20.5 3 5z"/><path d="M7.5 5L12 13l4.5-8"/></svg>
+                  <span>Vue.js</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M8.5 16V8l7.5 9.5V8"/></svg>
+                  <span>Next.js</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17.5 5.5a5 5 0 00-7.2-.8l-4 3a5 5 0 00-1.2 6.8 5 5 0 001.6 1.5"/><path d="M6.5 18.5a5 5 0 007.2.8l4-3a5 5 0 001.2-6.8 5 5 0 00-1.6-1.5"/></svg>
+                  <span>Svelte</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10M14 10h3"/></svg>
+                  <span>Express</span>
+                </div>
+                <div class="js-tech-item">
+                  <svg class="js-tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 9h6M10 9v8M14.5 16.5c.6.4 1.3.6 2 .6 1.2 0 2-.6 2-1.5 0-1-.9-1.4-2-1.8-1-.3-1.8-.8-1.8-1.7 0-.9.8-1.5 1.8-1.5.7 0 1.3.2 1.8.5"/></svg>
+                  <span>TypeScript</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!----------------------------------------- FIN CUARTA PARTE --------------------------------------------------------------------->
+
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div><a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span></div>
+          <p>Curso completo de JavaScripts de Cero a Experto siguiendo los cursos realizados por Danny Jimenez.</p>
+        </div>
+        <div>
+          <h4>📌 Sintaxis</h4>
+          <ul>
+            <li><a href="studio.html">Comentarios</a></li>
+            <li><a href="studio.html#team">Tipos de datos</a></li>
+            <li><a href="services.html">Tipos de dato objeto</a></li>
+            <li><a href="services.html#rates">Declaración y Asignación</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>📌 Operadores</h4>
+          <ul>
+            <li><a href="work.html">Operadores aritméticos</a></li>
+            <li><a href="work.html#archive">Operadores de asignación</a></li>
+            <li><a href="work.html#editorial">Operadores Lógicos</a></li>
+            <li><a href="work.html#architecture">Operadores de comparación</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>📌 Condicionales</h4>
+          <ul>
+            <li><a href="contact.html">If Else</a></li>
+            <li><a href="contact.html#press">Switch</a></li>
+            <li><a href="contact.html#careers">If Else If</a></li>
+            <li><a href="#">ForEach</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Danny Jiménez · Todos los derechos reservados · Cúa, Venezuela</p>
+        <div class="footer-meta-links">
+          <a href="#">Ciclos</a>
+          <a href="#">Funciones</a>
+          <a href="#">Colecciones de datos</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+
+  <!-- Slider del hero: deslizamiento con parallax + zoom lento -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const slides    = Array.from(document.querySelectorAll('#heroSlider .slide'));
+      const tagModulo = document.getElementById('tagModulo');
+      const tagTitulo = document.getElementById('tagTitulo');
+      const tagExtra  = document.getElementById('tagExtra');
+      const tagTop    = document.querySelector('.ft-top');
+      const tagBottom = document.querySelector('.ft-bottom');
+      if (slides.length <= 1) return;
+
+      const DURACION  = 1200;  // igual que la transición "translate" del CSS
+      const INTERVALO = 5500;  // tiempo entre cambios
+      let current = 0;
+      let timer = null;
+      let ocupado = false;
+
+      function actualizarEtiquetas(dataset) {
+        tagTop.classList.add('is-swapping');
+        tagBottom.classList.add('is-swapping');
+        setTimeout(() => {
+          tagModulo.textContent = dataset.modulo;
+          tagTitulo.textContent = dataset.titulo;
+          tagExtra.textContent  = dataset.extra;
+          tagTop.classList.remove('is-swapping');
+          tagBottom.classList.remove('is-swapping');
+        }, 300);
+      }
+
+      function cambiar() {
+        if (ocupado) return;
+        ocupado = true;
+
+        const saliente = slides[current];
+        current = (current + 1) % slides.length;
+        const entrante = slides[current];
+
+        saliente.classList.remove('active');
+        saliente.classList.add('is-leaving');
+        entrante.classList.add('active');
+        actualizarEtiquetas(entrante.dataset);
+
+        // Cuando termina el movimiento, la saliente vuelve a su posición de espera sin animar
+        setTimeout(() => {
+          saliente.classList.add('no-anim');
+          saliente.classList.remove('is-leaving');
+          void saliente.offsetWidth;            // fuerza el reinicio inmediato
+          saliente.classList.remove('no-anim');
+          ocupado = false;
+        }, DURACION + 80);
+      }
+
+      function iniciar() { clearInterval(timer); timer = setInterval(cambiar, INTERVALO); }
+
+      // Precarga y decodifica todas las imágenes antes de empezar
+      Promise.all(slides.map(img => img.decode ? img.decode().catch(() => {}) : Promise.resolve()))
+        .then(iniciar);
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) clearInterval(timer); else iniciar();
+      });
+    });
+  </script>
+</body>
+</html>
+
+<!-----------------------------------------------------------------------------------------------------------|
+| NOMBRE    :  DANNY JOSE JIMENEZ GUTIERREZ                                                                  |
+| CURSO     :  JAVASCRIPT · DESARROLLADOR WEB · MIRANDA , CUA  2026                                          |
+------------------------------------------------------------------------------------------------------------>

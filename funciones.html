@@ -1,0 +1,196 @@
+<!-----------------------------------------------------------------------------------------------------------|
+| NOMBRE    :  DANNY JOSE JIMENEZ GUTIERREZ                                                                  |
+| CURSO     :  JAVASCRIPT · DESARROLLADOR WEB · MIRANDA , CUA  2026                                          |
+| PÁGINA    :  MÓDULO 05 · Funciones                                                                    |
+------------------------------------------------------------------------------------------------------------>
+
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Funciones | JavaScripts · Danny Jimenez</title>
+  <meta name="description" content="Módulo 05 de JavaScript: funciones, parámetros, arrow functions, scope y callbacks."/>
+  <link rel="icon" type="image/png" href="assets/img/images.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter+Tight:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container container--wide">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span>
+        <div class="nav-links" role="navigation">
+          <a href="index.html">Inicio</a>
+          <a href="work.html">Sintaxis</a>
+          <a href="operadores.html">Operadores</a>
+          <a href="condicionales.html">Condicionales</a>
+          <a href="ciclos.html">Ciclos</a>
+          <a href="funciones.html">Funciones</a>
+          <a href="colecciones.html">Colecciones de datos</a>
+          </div>
+        <div class="nav-cta-row">
+          <a href="temario.html" class="btn btn--ghost btn--lg">Temario
+            <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span aria-hidden="true"></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container container--wide">
+        <div class="crumbs"><a href="index.html">Inicio</a> / <span>Módulo 05 · Funciones</span></div>
+        <h1 class="page-title">Funciones <span class="lime">reutilizables.</span></h1>
+        <p class="lede">Una función es un bloque de código con nombre que puedes llamar cuantas veces quieras. Es la pieza clave para escribir programas ordenados y sin repetición.</p>
+        <div class="chip-row"><span class="chip"><b>4</b> lecciones</span><span class="chip"><b>=></b> arrow functions</span><span class="chip"><b>scope</b> y callbacks</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container container--wide">
+        <div class="lesson-layout">
+
+          <aside class="toc" aria-label="Contenido de la página">
+            <span class="label">En esta página</span>
+            <ol><li><a href="#declaracion">Declaración</a></li><li><a href="#parametros">Parámetros</a></li><li><a href="#arrow">Arrow functions</a></li><li><a href="#scope">Scope y callbacks</a></li></ol>
+          </aside>
+
+          <div class="lessons">
+
+<article class="lesson reveal" id="declaracion"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 01</span><h2>Declarar y llamar funciones</h2></div><p>Hay dos formas clásicas: la <strong>declaración</strong> y la <strong>expresión</strong> de función. Ambas se ejecutan al llamarlas con paréntesis.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>funciones.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">function</span> <span class="f">sumar</span>(a, b) {
+  <span class="k">return</span> a + b;
+}
+
+<span class="k">const</span> restar = <span class="k">function</span> (a, b) {
+  <span class="k">return</span> a - b;
+};
+
+<span class="p">console</span>.<span class="f">log</span>(<span class="f">sumar</span>(<span class="n">4</span>, <span class="n">3</span>));
+<span class="p">console</span>.<span class="f">log</span>(<span class="f">restar</span>(<span class="n">4</span>, <span class="n">3</span>));</code></pre></div><div class="console-out"><b>Consola</b>7<br/>1</div><div class="callout"><b>Hoisting</b><p>Una función declarada con <code>function</code> puede llamarse antes de su definición. Una expresión guardada en <code>const</code> no.</p></div></article>
+<article class="lesson reveal" id="parametros"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 02</span><h2>Parámetros y return</h2></div><p>Los parámetros reciben datos y <code>return</code> devuelve el resultado. Puedes dar valores por defecto y recibir una cantidad variable de argumentos con <code>...</code>.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>parametros.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">function</span> <span class="f">presentar</span>(nombre, edad = <span class="n">18</span>) {
+  <span class="k">return</span> <span class="s">`${nombre} tiene ${edad} años`</span>;
+}
+
+<span class="p">console</span>.<span class="f">log</span>(<span class="f">presentar</span>(<span class="s">"Ana"</span>, <span class="n">22</span>));
+<span class="p">console</span>.<span class="f">log</span>(<span class="f">presentar</span>(<span class="s">"Luis"</span>));
+
+<span class="k">function</span> <span class="f">sumarTodo</span>(...<span class="p">numeros</span>) {
+  <span class="k">return</span> numeros.<span class="f">reduce</span>((acc, n) =&gt; acc + n, <span class="n">0</span>);
+}
+
+<span class="p">console</span>.<span class="f">log</span>(<span class="f">sumarTodo</span>(<span class="n">1</span>, <span class="n">2</span>, <span class="n">3</span>, <span class="n">4</span>));</code></pre></div><div class="console-out"><b>Consola</b>Ana tiene 22 años<br/>Luis tiene 18 años<br/>10</div></article>
+<article class="lesson reveal" id="arrow"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 03</span><h2>Arrow functions</h2></div><p>Sintaxis corta de ES6. Si el cuerpo es una sola expresión, el <code>return</code> es implícito.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>arrow.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">const</span> doble = (n) =&gt; n * <span class="n">2</span>;
+<span class="k">const</span> saludar = nombre =&gt; <span class="s">`Hola, ${nombre}`</span>;
+
+<span class="k">const</span> area = (base, altura) =&gt; {
+  <span class="k">const</span> resultado = (base * altura) / <span class="n">2</span>;
+  <span class="k">return</span> resultado;
+};
+
+<span class="p">console</span>.<span class="f">log</span>(<span class="f">doble</span>(<span class="n">4</span>));
+<span class="p">console</span>.<span class="f">log</span>(<span class="f">saludar</span>(<span class="s">"Danny"</span>));
+<span class="p">console</span>.<span class="f">log</span>(<span class="f">area</span>(<span class="n">6</span>, <span class="n">3</span>));</code></pre></div><div class="console-out"><b>Consola</b>8<br/>Hola, Danny<br/>9</div></article>
+<article class="lesson reveal" id="scope"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 04</span><h2>Scope, callbacks y closures</h2></div><p>El <strong>scope</strong> define dónde existe una variable. Un <strong>callback</strong> es una función que se pasa a otra para ejecutarse después. Un <strong>closure</strong> recuerda las variables de donde nació.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>scope.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">const</span> mensajeGlobal = <span class="s">"visible en todo el archivo"</span>;
+
+<span class="k">function</span> <span class="f">demo</span>() {
+  <span class="k">const</span> local = <span class="s">"solo dentro de la función"</span>;
+  <span class="p">console</span>.<span class="f">log</span>(mensajeGlobal, <span class="s">"|"</span>, local);
+}
+<span class="f">demo</span>();
+<span class="c">// console.log(local);  → ReferenceError</span>
+
+<span class="k">function</span> <span class="f">ejecutar</span>(callback) {
+  <span class="p">console</span>.<span class="f">log</span>(<span class="s">"Antes"</span>);
+  <span class="f">callback</span>();
+  <span class="p">console</span>.<span class="f">log</span>(<span class="s">"Después"</span>);
+}
+<span class="f">ejecutar</span>(() =&gt; <span class="p">console</span>.<span class="f">log</span>(<span class="s">"Soy un callback"</span>));
+
+<span class="k">function</span> <span class="f">crearContador</span>() {
+  <span class="k">let</span> cuenta = <span class="n">0</span>;
+  <span class="k">return</span> () =&gt; ++cuenta;     <span class="c">// closure</span>
+}
+<span class="k">const</span> siguiente = <span class="f">crearContador</span>();
+<span class="p">console</span>.<span class="f">log</span>(<span class="f">siguiente</span>(), <span class="f">siguiente</span>());</code></pre></div><div class="console-out"><b>Consola</b>visible en todo el archivo | solo dentro de la función<br/>Antes<br/>Soy un callback<br/>Después<br/>1 2</div></article>
+
+            <nav class="pager" aria-label="Navegación entre módulos">
+              <a href="ciclos.html">
+                <span class="wm-cap">← Módulo anterior</span>
+                <span class="wm-title">04 · Ciclos y Bucles</span>
+              </a>
+              <a class="next" href="colecciones.html">
+                <span class="wm-cap">Siguiente módulo →</span>
+                <span class="wm-title">06 · Colecciones de Datos</span>
+              </a>
+            </nav>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div><a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span></div>
+          <p>Curso completo de JavaScripts de Cero a Experto siguiendo los cursos realizados por Danny Jimenez.</p>
+        </div>
+        <div><h4>📌 Sintaxis</h4><ul>
+          <li><a href="work.html#comentarios">Comentarios</a></li><li><a href="work.html#tipos-de-datos">Tipos de datos</a></li>
+          <li><a href="work.html#objetos">Tipos de dato objeto</a></li><li><a href="work.html#declaracion">Declaración y Asignación</a></li></ul></div>
+        <div><h4>📌 Operadores</h4><ul>
+          <li><a href="operadores.html#aritmeticos">Operadores aritméticos</a></li><li><a href="operadores.html#asignacion">Operadores de asignación</a></li>
+          <li><a href="operadores.html#logicos">Operadores Lógicos</a></li><li><a href="operadores.html#comparacion">Operadores de comparación</a></li></ul></div>
+        <div><h4>📌 Condicionales</h4><ul>
+          <li><a href="condicionales.html#if-else">If Else</a></li><li><a href="condicionales.html#switch">Switch</a></li>
+          <li><a href="condicionales.html#else-if">If Else If</a></li><li><a href="ciclos.html#colecciones">ForEach</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Danny Jiménez · Todos los derechos reservados · Cúa, Venezuela</p>
+        <div class="footer-meta-links"><a href="ciclos.html">Ciclos</a><a href="funciones.html">Funciones</a><a href="colecciones.html">Colecciones de datos</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+
+  <!-- Copiar código + resaltar la lección visible en el índice -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const code = btn.closest('.code-block').querySelector('pre').innerText;
+          try { await navigator.clipboard.writeText(code); btn.textContent = '¡Copiado!'; }
+          catch { btn.textContent = 'Error'; }
+          setTimeout(() => (btn.textContent = 'Copiar'), 1800);
+        });
+      });
+
+      const links = document.querySelectorAll('.toc a');
+      const lessons = Array.from(links).map(a => document.querySelector(a.getAttribute('href')));
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (e.isIntersecting) links.forEach(a => a.classList.toggle('is-current', a.getAttribute('href') === '#' + e.target.id));
+          });
+        }, { rootMargin: '-30% 0px -60% 0px' });
+        lessons.forEach(l => l && io.observe(l));
+      }
+    });
+  </script>
+</body>
+</html>

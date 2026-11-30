@@ -1,0 +1,178 @@
+<!-----------------------------------------------------------------------------------------------------------|
+| NOMBRE    :  DANNY JOSE JIMENEZ GUTIERREZ                                                                  |
+| CURSO     :  JAVASCRIPT · DESARROLLADOR WEB · MIRANDA , CUA  2026                                          |
+| PÁGINA    :  MÓDULO 02 · Operadores                                                                    |
+------------------------------------------------------------------------------------------------------------>
+
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Operadores | JavaScripts · Danny Jimenez</title>
+  <meta name="description" content="Módulo 02 de JavaScript: operadores aritméticos, de asignación, de comparación y lógicos."/>
+  <link rel="icon" type="image/png" href="assets/img/images.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter+Tight:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+ <header class="site-header">
+    <div class="container container--wide">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span>
+        <div class="nav-links" role="navigation">
+          <a href="index.html">Inicio</a>
+          <a href="work.html">Sintaxis</a>
+          <a href="operadores.html">Operadores</a>
+          <a href="condicionales.html">Condicionales</a>
+          <a href="ciclos.html">Ciclos</a>
+          <a href="funciones.html">Funciones</a>
+          <a href="colecciones.html">Colecciones de datos</a>
+          </div>
+        <div class="nav-cta-row">
+          <a href="temario.html" class="btn btn--ghost btn--lg">Temario
+            <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span aria-hidden="true"></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container container--wide">
+        <div class="crumbs"><a href="index.html">Inicio</a> / <span>Módulo 02 · Operadores</span></div>
+        <h1 class="page-title">Los <span class="lime">operadores.</span></h1>
+        <p class="lede">Los operadores son los símbolos que hacen el trabajo: calculan, guardan, comparan y combinan valores. Aquí aprenderás los cuatro grupos que usarás en cada programa.</p>
+        <div class="chip-row"><span class="chip"><b>4</b> lecciones</span><span class="chip"><b>===</b> comparación estricta</span><span class="chip"><b>??</b> operador moderno</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container container--wide">
+        <div class="lesson-layout">
+
+          <aside class="toc" aria-label="Contenido de la página">
+            <span class="label">En esta página</span>
+            <ol><li><a href="#aritmeticos">Aritméticos</a></li><li><a href="#asignacion">Asignación</a></li><li><a href="#comparacion">Comparación</a></li><li><a href="#logicos">Lógicos</a></li></ol>
+          </aside>
+
+          <div class="lessons">
+
+<article class="lesson reveal" id="aritmeticos"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 01</span><h2>Operadores aritméticos</h2></div><p>Realizan operaciones matemáticas con números. Siguen el orden normal de las matemáticas: primero potencias, luego multiplicación y división, y al final suma y resta.</p><div class="table-wrap"><table class="data-table"><thead><tr><th>Operador</th><th>Nombre</th><th>Ejemplo</th><th>Resultado</th></tr></thead><tbody><tr><td><code>+</code></td><td>Suma</td><td><code>10 + 3</code></td><td>13</td></tr><tr><td><code>-</code></td><td>Resta</td><td><code>10 - 3</code></td><td>7</td></tr><tr><td><code>*</code></td><td>Multiplicación</td><td><code>10 * 3</code></td><td>30</td></tr><tr><td><code>/</code></td><td>División</td><td><code>10 / 4</code></td><td>2.5</td></tr><tr><td><code>%</code></td><td>Residuo</td><td><code>10 % 3</code></td><td>1</td></tr><tr><td><code>**</code></td><td>Potencia</td><td><code>2 ** 3</code></td><td>8</td></tr><tr><td><code>++</code> / <code>--</code></td><td>Incremento / decremento</td><td><code>i++</code></td><td>suma o resta 1</td></tr></tbody></table></div><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>aritmeticos.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">const</span> a = <span class="n">10</span>;
+<span class="k">const</span> b = <span class="n">3</span>;
+
+<span class="p">console</span>.<span class="f">log</span>(a + b);    <span class="c">// 13</span>
+<span class="p">console</span>.<span class="f">log</span>(a % b);    <span class="c">// 1</span>
+<span class="p">console</span>.<span class="f">log</span>(a ** b);   <span class="c">// 1000</span>
+
+<span class="k">let</span> contador = <span class="n">0</span>;
+contador++;            <span class="c">// 1</span>
+contador--;            <span class="c">// 0</span>
+
+<span class="p">console</span>.<span class="f">log</span>(<span class="s">"5"</span> + <span class="n">2</span>);  <span class="c">// "52"  (concatena texto)</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="s">"5"</span> - <span class="n">2</span>);  <span class="c">// 3     (convierte a número)</span></code></pre></div><div class="console-out"><b>Consola</b>13<br/>1<br/>1000<br/>52<br/>3</div><div class="callout"><b>Ojo</b><p>El operador <code>+</code> con texto <strong>concatena</strong> en lugar de sumar. Los demás convierten el texto a número.</p></div></article>
+<article class="lesson reveal" id="asignacion"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 02</span><h2>Operadores de asignación</h2></div><p>Guardan un valor en una variable. Los compuestos combinan una operación con la asignación para escribir menos código.</p><div class="table-wrap"><table class="data-table"><thead><tr><th>Operador</th><th>Equivale a</th><th>Ejemplo</th></tr></thead><tbody><tr><td><code>=</code></td><td>Asigna</td><td><code>x = 5</code></td></tr><tr><td><code>+=</code></td><td><code>x = x + n</code></td><td><code>x += 2</code></td></tr><tr><td><code>-=</code></td><td><code>x = x - n</code></td><td><code>x -= 2</code></td></tr><tr><td><code>*=</code></td><td><code>x = x * n</code></td><td><code>x *= 2</code></td></tr><tr><td><code>/=</code></td><td><code>x = x / n</code></td><td><code>x /= 2</code></td></tr><tr><td><code>%=</code></td><td><code>x = x % n</code></td><td><code>x %= 2</code></td></tr><tr><td><code>**=</code></td><td><code>x = x ** n</code></td><td><code>x **= 2</code></td></tr></tbody></table></div><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>asignacion.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">let</span> total = <span class="n">10</span>;
+total += <span class="n">5</span>;    <span class="c">// 15</span>
+total -= <span class="n">3</span>;    <span class="c">// 12</span>
+total *= <span class="n">2</span>;    <span class="c">// 24</span>
+total /= <span class="n">4</span>;    <span class="c">// 6</span>
+total %= <span class="n">4</span>;    <span class="c">// 2</span>
+total **= <span class="n">3</span>;   <span class="c">// 8</span>
+<span class="p">console</span>.<span class="f">log</span>(total);</code></pre></div><div class="console-out"><b>Consola</b>8</div></article>
+<article class="lesson reveal" id="comparacion"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 03</span><h2>Operadores de comparación</h2></div><p>Comparan dos valores y siempre devuelven un booleano: <code>true</code> o <code>false</code>. Son la base de las condiciones.</p><div class="table-wrap"><table class="data-table"><thead><tr><th>Operador</th><th>Significado</th><th>Ejemplo</th></tr></thead><tbody><tr><td><code>==</code></td><td>Igual (convierte tipos)</td><td><code>5 == "5"</code> → true</td></tr><tr><td><code>===</code></td><td>Estrictamente igual</td><td><code>5 === "5"</code> → false</td></tr><tr><td><code>!=</code></td><td>Distinto (convierte tipos)</td><td><code>5 != "5"</code> → false</td></tr><tr><td><code>!==</code></td><td>Estrictamente distinto</td><td><code>5 !== "5"</code> → true</td></tr><tr><td><code>&gt;</code> <code>&lt;</code></td><td>Mayor / menor</td><td><code>7 &gt; 3</code> → true</td></tr><tr><td><code>&gt;=</code> <code>&lt;=</code></td><td>Mayor o igual / menor o igual</td><td><code>7 &lt;= 7</code> → true</td></tr></tbody></table></div><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>comparacion.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="p">console</span>.<span class="f">log</span>(<span class="n">5</span> == <span class="s">"5"</span>);    <span class="c">// true  (convierte tipos)</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="n">5</span> === <span class="s">"5"</span>);   <span class="c">// false (tipo distinto)</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="n">5</span> !== <span class="s">"5"</span>);   <span class="c">// true</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="n">7</span> &gt;= <span class="n">7</span>);      <span class="c">// true</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="n">NaN</span> === <span class="n">NaN</span>); <span class="c">// false</span></code></pre></div><div class="console-out"><b>Consola</b>true<br/>false<br/>true<br/>true<br/>false</div><div class="callout"><b>Buena práctica</b><p>Usa siempre <code>===</code> y <code>!==</code>. Evitan resultados raros por la conversión automática de tipos.</p></div></article>
+<article class="lesson reveal" id="logicos"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 04</span><h2>Operadores lógicos</h2></div><p>Combinan condiciones. <code>&amp;&amp;</code> exige que todas sean verdaderas, <code>||</code> que al menos una lo sea y <code>!</code> invierte el resultado.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>logicos.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">const</span> edad = <span class="n">20</span>;
+<span class="k">const</span> tieneDni = <span class="n">true</span>;
+
+<span class="p">console</span>.<span class="f">log</span>(edad &gt;= <span class="n">18</span> &amp;&amp; tieneDni);  <span class="c">// true</span>
+<span class="p">console</span>.<span class="f">log</span>(edad &lt; <span class="n">18</span> || tieneDni);   <span class="c">// true</span>
+<span class="p">console</span>.<span class="f">log</span>(!tieneDni);               <span class="c">// false</span>
+
+<span class="k">const</span> nombre = <span class="n">null</span>;
+<span class="p">console</span>.<span class="f">log</span>(nombre ?? <span class="s">"Invitado"</span>);    <span class="c">// "Invitado"</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="n">0</span> || <span class="s">"por defecto"</span>);      <span class="c">// "por defecto"</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="n">0</span> ?? <span class="s">"por defecto"</span>);      <span class="c">// 0</span></code></pre></div><div class="console-out"><b>Consola</b>true<br/>true<br/>false<br/>Invitado<br/>por defecto<br/>0</div><h3>Valores falsy</h3><p>En una condición, estos valores cuentan como falsos: <code>false</code>, <code>0</code>, <code>""</code>, <code>null</code>, <code>undefined</code> y <code>NaN</code>. Todo lo demás es verdadero (<em>truthy</em>).</p><div class="callout"><b>Diferencia clave</b><p><code>||</code> reemplaza cualquier valor falsy (incluido el 0). <code>??</code> solo reemplaza <code>null</code> y <code>undefined</code>.</p></div></article>
+
+            <nav class="pager" aria-label="Navegación entre módulos">
+              <a href="sintaxis.html">
+                <span class="wm-cap">← Módulo anterior</span>
+                <span class="wm-title">01 · Sintaxis y Variables</span>
+              </a>
+              <a class="next" href="condicionales.html">
+                <span class="wm-cap">Siguiente módulo →</span>
+                <span class="wm-title">03 · Condicionales</span>
+              </a>
+            </nav>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div><a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span></div>
+          <p>Curso completo de JavaScripts de Cero a Experto siguiendo los cursos realizados por Danny Jimenez.</p>
+        </div>
+        <div><h4>📌 Sintaxis</h4><ul>
+          <li><a href="work.html#comentarios">Comentarios</a></li><li><a href="work.html#tipos-de-datos">Tipos de datos</a></li>
+          <li><a href="work.html#objetos">Tipos de dato objeto</a></li><li><a href="work.html#declaracion">Declaración y Asignación</a></li></ul></div>
+        <div><h4>📌 Operadores</h4><ul>
+          <li><a href="operadores.html#aritmeticos">Operadores aritméticos</a></li><li><a href="operadores.html#asignacion">Operadores de asignación</a></li>
+          <li><a href="operadores.html#logicos">Operadores Lógicos</a></li><li><a href="operadores.html#comparacion">Operadores de comparación</a></li></ul></div>
+        <div><h4>📌 Condicionales</h4><ul>
+          <li><a href="condicionales.html#if-else">If Else</a></li><li><a href="condicionales.html#switch">Switch</a></li>
+          <li><a href="condicionales.html#else-if">If Else If</a></li><li><a href="ciclos.html#colecciones">ForEach</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Danny Jiménez · Todos los derechos reservados · Cúa, Venezuela</p>
+        <div class="footer-meta-links"><a href="ciclos.html">Ciclos</a><a href="funciones.html">Funciones</a><a href="colecciones.html">Colecciones de datos</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+
+  <!-- Copiar código + resaltar la lección visible en el índice -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const code = btn.closest('.code-block').querySelector('pre').innerText;
+          try { await navigator.clipboard.writeText(code); btn.textContent = '¡Copiado!'; }
+          catch { btn.textContent = 'Error'; }
+          setTimeout(() => (btn.textContent = 'Copiar'), 1800);
+        });
+      });
+
+      const links = document.querySelectorAll('.toc a');
+      const lessons = Array.from(links).map(a => document.querySelector(a.getAttribute('href')));
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (e.isIntersecting) links.forEach(a => a.classList.toggle('is-current', a.getAttribute('href') === '#' + e.target.id));
+          });
+        }, { rootMargin: '-30% 0px -60% 0px' });
+        lessons.forEach(l => l && io.observe(l));
+      }
+    });
+  </script>
+</body>
+</html>

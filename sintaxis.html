@@ -1,0 +1,340 @@
+<!-----------------------------------------------------------------------------------------------------------|
+| NOMBRE    :  DANNY JOSE JIMENEZ GUTIERREZ                                                                  |
+| CURSO     :  JAVASCRIPT · DESARROLLADOR WEB · MIRANDA , CUA  2026                                          |
+| PÁGINA    :  MÓDULO 01 · SINTAXIS Y VARIABLES                                                              |
+------------------------------------------------------------------------------------------------------------>
+
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Sintaxis | JavaScripts · Danny Jimenez</title>
+  <meta name="description" content="Módulo 01 del curso de JavaScript: comentarios, tipos de datos, objetos, declaración y asignación de variables."/>
+  <link rel="icon" type="image/png" href="assets/img/images.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter+Tight:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+ <header class="site-header">
+    <div class="container container--wide">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span>
+        <div class="nav-links" role="navigation">
+          <a href="index.html">Inicio</a>
+          <a href="work.html">Sintaxis</a>
+          <a href="operadores.html">Operadores</a>
+          <a href="condicionales.html">Condicionales</a>
+          <a href="ciclos.html">Ciclos</a>
+          <a href="funciones.html">Funciones</a>
+          <a href="colecciones.html">Colecciones de datos</a>
+          </div>
+        <div class="nav-cta-row">
+          <a href="temario.html" class="btn btn--ghost btn--lg">Temario
+            <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span aria-hidden="true"></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== ENCABEZADO DE PÁGINA ===================== -->
+    <section class="page-hero">
+      <div class="container container--wide">
+        <div class="crumbs"><a href="index.html">Inicio</a> / <span>Módulo 01 · Sintaxis</span></div>
+        <h1 class="page-title">Sintaxis y <span class="lime">variables.</span></h1>
+        <p class="lede">
+          Las reglas básicas del lenguaje: cómo se escriben los comentarios, qué tipos de datos existe, cómo funcionan los objetos y cómo guardar valores con <code class="inline">let</code> y <code class="inline">const</code>. Todo con ejemplos que puedes copiar y probar en la consola.
+        </p>
+        <div class="chip-row">
+          <span class="chip"><b>4</b> lecciones</span>
+          <span class="chip"><b>ES6+</b> moderno</span>
+          <span class="chip"><b>Consola</b> del navegador</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LECCIONES ===================== -->
+    <section>
+      <div class="container container--wide">
+        <div class="lesson-layout">
+
+          <!-- Índice lateral -->
+          <aside class="toc" aria-label="Contenido de la página">
+            <span class="label">En esta página</span>
+            <ol>
+              <li><a href="#comentarios">Comentarios</a></li>
+              <li><a href="#tipos-de-datos">Tipos de datos</a></li>
+              <li><a href="#objetos">Tipo objeto</a></li>
+              <li><a href="#declaracion">Declaración y asignación</a></li>
+            </ol>
+          </aside>
+
+          <div class="lessons">
+
+            <!-- ---------- 1. COMENTARIOS ---------- -->
+            <article class="lesson reveal" id="comentarios">
+              <div class="lesson-head">
+                <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 01</span>
+                <h2>Comentarios</h2>
+              </div>
+              <p>
+                Los comentarios son notas para las personas: JavaScript las ignora por completo. Sirven para explicar el código, dejar recordatorios o desactivar una línea temporalmente.
+              </p>
+
+              <div class="code-block">
+                <div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>comentarios.js</span><button class="copy-btn" type="button">Copiar</button></div>
+<pre><code><span class="c">// Comentario de una sola línea</span>
+<span class="k">let</span> edad = <span class="n">25</span>; <span class="c">// también puede ir al final de una línea</span>
+
+<span class="c">/*
+  Comentario de varias líneas.
+  Útil para explicaciones largas.
+*/</span>
+
+<span class="c">// console.log("Esta línea no se ejecuta");</span>
+<span class="p">console</span>.<span class="f">log</span>(edad);</code></pre>
+              </div>
+              <div class="console-out"><b>Consola</b>25</div>
+
+              <div class="callout">
+                <b>Buena práctica</b>
+                <p>Comenta el <em>porqué</em> de una decisión, no lo que ya dice el código. <code>// suma uno</code> sobre <code>i++</code> no aporta nada.</p>
+              </div>
+            </article>
+
+            <!-- ---------- 2. TIPOS DE DATOS ---------- -->
+            <article class="lesson reveal" id="tipos-de-datos">
+              <div class="lesson-head">
+                <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 02</span>
+                <h2>Tipos de datos</h2>
+              </div>
+              <p>
+                Cada valor en JavaScript tiene un tipo. Los <strong>primitivos</strong> son valores simples e inmutables. Con el operador <code>typeof</code> puedes comprobar de qué tipo es cualquier valor.
+              </p>
+
+              <div class="type-grid">
+                <div class="type-card"><span class="label">string</span><h4>Texto</h4><p><code>"Hola"</code>, <code>'JS'</code>, <code>`plantilla`</code></p></div>
+                <div class="type-card"><span class="label">number</span><h4>Números</h4><p><code>42</code>, <code>3.14</code>, <code>-7</code>, <code>NaN</code></p></div>
+                <div class="type-card"><span class="label">boolean</span><h4>Lógico</h4><p><code>true</code> o <code>false</code></p></div>
+                <div class="type-card"><span class="label">undefined</span><h4>Sin valor</h4><p>Variable declarada pero sin asignar.</p></div>
+                <div class="type-card"><span class="label">null</span><h4>Vacío intencional</h4><p>Ausencia de valor puesta a propósito.</p></div>
+                <div class="type-card"><span class="label">bigint · symbol</span><h4>Avanzados</h4><p><code>123n</code> para enteros enormes; <code>Symbol()</code> para claves únicas.</p></div>
+              </div>
+
+              <div class="code-block">
+                <div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>tipos.js</span><button class="copy-btn" type="button">Copiar</button></div>
+<pre><code><span class="k">const</span> nombre   = <span class="s">"Danny"</span>;
+<span class="k">const</span> edad     = <span class="n">30</span>;
+<span class="k">const</span> activo   = <span class="n">true</span>;
+<span class="k">let</span>   sinValor;
+<span class="k">const</span> vacio    = <span class="n">null</span>;
+
+<span class="p">console</span>.<span class="f">log</span>(<span class="k">typeof</span> nombre);   <span class="c">// "string"</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="k">typeof</span> edad);     <span class="c">// "number"</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="k">typeof</span> activo);   <span class="c">// "boolean"</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="k">typeof</span> sinValor); <span class="c">// "undefined"</span>
+<span class="p">console</span>.<span class="f">log</span>(<span class="k">typeof</span> vacio);    <span class="c">// "object"  ← rareza histórica</span></code></pre>
+              </div>
+
+              <div class="callout">
+                <b>Ojo</b>
+                <p><code>typeof null</code> devuelve <code>"object"</code>. Es un error histórico del lenguaje que se mantiene por compatibilidad. Para comprobar <code>null</code> usa <code>valor === null</code>.</p>
+              </div>
+            </article>
+
+            <!-- ---------- 3. OBJETOS ---------- -->
+            <article class="lesson reveal" id="objetos">
+              <div class="lesson-head">
+                <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 03</span>
+                <h2>Tipo de dato objeto</h2>
+              </div>
+              <p>
+                Un objeto agrupa información relacionada en pares <code>clave: valor</code>. Los arrays y las funciones también son objetos en JavaScript.
+              </p>
+
+              <div class="code-block">
+                <div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>objetos.js</span><button class="copy-btn" type="button">Copiar</button></div>
+<pre><code><span class="k">const</span> alumno = {
+  <span class="p">nombre</span>: <span class="s">"Ana"</span>,
+  <span class="p">edad</span>: <span class="n">22</span>,
+  <span class="p">cursos</span>: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>],
+  <span class="f">saludar</span>() {
+    <span class="k">return</span> <span class="s">`Hola, soy ${</span><span class="k">this</span>.<span class="p">nombre</span><span class="s">}`</span>;
+  }
+};
+
+<span class="p">console</span>.<span class="f">log</span>(alumno.<span class="p">nombre</span>);        <span class="c">// notación de punto</span>
+<span class="p">console</span>.<span class="f">log</span>(alumno[<span class="s">"edad"</span>]);       <span class="c">// notación de corchetes</span>
+<span class="p">console</span>.<span class="f">log</span>(alumno.<span class="p">cursos</span>[<span class="n">2</span>]);     <span class="c">// "JavaScript"</span>
+<span class="p">console</span>.<span class="f">log</span>(alumno.<span class="f">saludar</span>());
+
+alumno.<span class="p">edad</span> = <span class="n">23</span>;                 <span class="c">// modificar</span>
+alumno.<span class="p">ciudad</span> = <span class="s">"Cúa"</span>;             <span class="c">// agregar</span>
+<span class="k">delete</span> alumno.<span class="p">cursos</span>;               <span class="c">// eliminar</span></code></pre>
+              </div>
+              <div class="console-out"><b>Consola</b>Ana<br/>22<br/>JavaScript<br/>Hola, soy Ana</div>
+
+              <p>Una variable <code>const</code> que guarda un objeto <strong>no puede reasignarse</strong>, pero sus propiedades sí pueden cambiar, como acabas de ver.</p>
+            </article>
+
+            <!-- ---------- 4. DECLARACIÓN Y ASIGNACIÓN ---------- -->
+            <article class="lesson reveal" id="declaracion">
+              <div class="lesson-head">
+                <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 04</span>
+                <h2>Declaración y asignación</h2>
+              </div>
+              <p>
+                <strong>Declarar</strong> es crear la variable; <strong>asignar</strong> es darle un valor. Se pueden hacer a la vez o por separado.
+              </p>
+
+              <div class="code-block">
+                <div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>variables.js</span><button class="copy-btn" type="button">Copiar</button></div>
+<pre><code><span class="k">let</span> puntos;              <span class="c">// declaración</span>
+puntos = <span class="n">10</span>;             <span class="c">// asignación</span>
+
+<span class="k">let</span> nivel = <span class="n">1</span>;         <span class="c">// declaración + asignación</span>
+nivel = nivel + <span class="n">1</span>;       <span class="c">// se puede reasignar</span>
+
+<span class="k">const</span> PI = <span class="n">3.1416</span>;    <span class="c">// constante: no se reasigna</span>
+<span class="c">// PI = 3;             → TypeError: Assignment to constant variable.</span>
+
+<span class="c">// Plantillas de texto</span>
+<span class="k">const</span> mensaje = <span class="s">`Nivel ${</span>nivel<span class="s">}, puntos: ${</span>puntos<span class="s">}`</span>;
+<span class="p">console</span>.<span class="f">log</span>(mensaje);</code></pre>
+              </div>
+              <div class="console-out"><b>Consola</b>Nivel 2, puntos: 10</div>
+
+              <h3>let, const y var</h3>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Palabra</th><th>Reasignable</th><th>Alcance</th><th>Cuándo usarla</th></tr></thead>
+                  <tbody>
+                    <tr><td><code>const</code></td><td class="no">No</td><td>Bloque</td><td>Por defecto, siempre que el valor no cambie.</td></tr>
+                    <tr><td><code>let</code></td><td class="yes">Sí</td><td>Bloque</td><td>Cuando necesitas reasignar (contadores, acumuladores).</td></tr>
+                    <tr><td><code>var</code></td><td class="yes">Sí</td><td>Función</td><td>Evítala: es el estilo antiguo y causa errores de alcance.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h3>Reglas para nombrar variables</h3>
+              <ul class="check-list">
+                <li>Pueden contener letras, números, <code>_</code> y <code>$</code>, pero no empezar con un número.</li>
+                <li>Distinguen mayúsculas y minúsculas: <code>edad</code> y <code>Edad</code> son distintas.</li>
+                <li>No pueden ser palabras reservadas como <code>let</code>, <code>if</code> o <code>class</code>.</li>
+                <li>Convención: <code>camelCase</code> para variables y <code>MAYUSCULAS</code> para constantes fijas.</li>
+              </ul>
+            </article>
+
+            <!-- ---------- NAVEGACIÓN ---------- -->
+            <nav class="pager" aria-label="Navegación entre módulos">
+              <a href="index.html#modulos">
+                <span class="wm-cap">← Volver</span>
+                <span class="wm-title">Temario del curso</span>
+              </a>
+              <a class="next" href="operadores.html">
+                <span class="wm-cap">Siguiente módulo →</span>
+                <span class="wm-title">02 · Operadores</span>
+              </a>
+            </nav>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div><a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span></div>
+          <p>Curso completo de JavaScripts de Cero a Experto siguiendo los cursos realizados por Danny Jimenez.</p>
+        </div>
+        <div>
+          <h4>📌 Sintaxis</h4>
+          <ul>
+            <li><a href="work.html#comentarios">Comentarios</a></li>
+            <li><a href="work.html#tipos-de-datos">Tipos de datos</a></li>
+            <li><a href="work.html#objetos">Tipos de dato objeto</a></li>
+            <li><a href="work.html#declaracion">Declaración y Asignación</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>📌 Operadores</h4>
+          <ul>
+            <li><a href="studio.html">Operadores aritméticos</a></li>
+            <li><a href="studio.html">Operadores de asignación</a></li>
+            <li><a href="studio.html">Operadores Lógicos</a></li>
+            <li><a href="studio.html">Operadores de comparación</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>📌 Condicionales</h4>
+          <ul>
+            <li><a href="services.html">If Else</a></li>
+            <li><a href="services.html">Switch</a></li>
+            <li><a href="services.html">If Else If</a></li>
+            <li><a href="contact.html">ForEach</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Danny Jiménez · Todos los derechos reservados · Cúa, Venezuela</p>
+        <div class="footer-meta-links">
+          <a href="contact.html">Ciclos</a>
+          <a href="contact.html">Funciones</a>
+          <a href="contact.html">Colecciones de datos</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+
+  <!-- Copiar código + resaltar la lección visible en el índice -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Botones "Copiar"
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const code = btn.closest('.code-block').querySelector('pre').innerText;
+          try {
+            await navigator.clipboard.writeText(code);
+            btn.textContent = '¡Copiado!';
+          } catch {
+            btn.textContent = 'Error';
+          }
+          setTimeout(() => (btn.textContent = 'Copiar'), 1800);
+        });
+      });
+
+      // Índice lateral: marca la lección que se está leyendo
+      const links = document.querySelectorAll('.toc a');
+      const lessons = Array.from(links).map(a => document.querySelector(a.getAttribute('href')));
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              links.forEach(a => a.classList.toggle('is-current', a.getAttribute('href') === '#' + e.target.id));
+            }
+          });
+        }, { rootMargin: '-30% 0px -60% 0px' });
+        lessons.forEach(l => l && io.observe(l));
+      }
+    });
+  </script>
+</body>
+</html>

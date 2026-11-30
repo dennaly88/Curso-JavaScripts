@@ -1,0 +1,182 @@
+<!-----------------------------------------------------------------------------------------------------------|
+| NOMBRE    :  DANNY JOSE JIMENEZ GUTIERREZ                                                                  |
+| CURSO     :  JAVASCRIPT · DESARROLLADOR WEB · MIRANDA , CUA  2026                                          |
+| PÁGINA    :  MÓDULO 06 · Colecciones de Datos                                                                    |
+------------------------------------------------------------------------------------------------------------>
+
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Colecciones de Datos | JavaScripts · Danny Jimenez</title>
+  <meta name="description" content="Módulo 06 de JavaScript: arrays, map, filter, reduce, objetos, Map y Set."/>
+  <link rel="icon" type="image/png" href="assets/img/images.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter+Tight:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+   <header class="site-header">
+    <div class="container container--wide">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span>
+        <div class="nav-links" role="navigation">
+          <a href="index.html">Inicio</a>
+          <a href="work.html">Sintaxis</a>
+          <a href="operadores.html">Operadores</a>
+          <a href="condicionales.html">Condicionales</a>
+          <a href="ciclos.html">Ciclos</a>
+          <a href="funciones.html">Funciones</a>
+          <a href="colecciones.html">Colecciones de datos</a>
+          </div>
+        <div class="nav-cta-row">
+          <a href="temario.html" class="btn btn--ghost btn--lg">Temario
+            <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span aria-hidden="true"></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container container--wide">
+        <div class="crumbs"><a href="index.html">Inicio</a> / <span>Módulo 06 · Colecciones de Datos</span></div>
+        <h1 class="page-title">Colecciones <span class="lime">de datos.</span></h1>
+        <p class="lede">Los programas reales manejan listas y conjuntos de información. Aquí dominarás arrays, sus métodos funcionales, objetos, Map y Set.</p>
+        <div class="chip-row"><span class="chip"><b>4</b> lecciones</span><span class="chip"><b>map · filter</b> reduce · find</span><span class="chip"><b>Map</b> y Set</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container container--wide">
+        <div class="lesson-layout">
+
+          <aside class="toc" aria-label="Contenido de la página">
+            <span class="label">En esta página</span>
+            <ol><li><a href="#arrays">Arrays</a></li><li><a href="#metodos">map, filter, reduce</a></li><li><a href="#objetos">Objetos</a></li><li><a href="#map-set">Map y Set</a></li></ol>
+          </aside>
+
+          <div class="lessons">
+
+<article class="lesson reveal" id="arrays"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 01</span><h2>Arrays</h2></div><p>Un array guarda valores ordenados en posiciones numeradas desde 0. Tiene métodos para agregar, quitar y buscar elementos.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>arrays.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">const</span> nums = [<span class="n">10</span>, <span class="n">20</span>, <span class="n">30</span>];
+
+nums.<span class="f">push</span>(<span class="n">40</span>);       <span class="c">// agrega al final</span>
+nums.<span class="f">pop</span>();          <span class="c">// quita el último</span>
+nums.<span class="f">unshift</span>(<span class="n">5</span>);     <span class="c">// agrega al inicio</span>
+nums.<span class="f">shift</span>();        <span class="c">// quita el primero</span>
+
+<span class="p">console</span>.<span class="f">log</span>(nums.<span class="p">length</span>);
+<span class="p">console</span>.<span class="f">log</span>(nums.<span class="f">includes</span>(<span class="n">20</span>));
+<span class="p">console</span>.<span class="f">log</span>(nums.<span class="f">indexOf</span>(<span class="n">30</span>));
+<span class="p">console</span>.<span class="f">log</span>(nums.<span class="f">slice</span>(<span class="n">1</span>, <span class="n">3</span>));</code></pre></div><div class="console-out"><b>Consola</b>3<br/>true<br/>2<br/>[20, 30]</div><div class="table-wrap"><table class="data-table"><thead><tr><th>Método</th><th>Qué hace</th></tr></thead><tbody><tr><td><code>push / pop</code></td><td>Agrega / quita al final</td></tr><tr><td><code>unshift / shift</code></td><td>Agrega / quita al inicio</td></tr><tr><td><code>includes / indexOf</code></td><td>Busca un valor</td></tr><tr><td><code>slice</code></td><td>Copia una parte sin modificar el original</td></tr><tr><td><code>splice</code></td><td>Quita o inserta elementos modificando el array</td></tr></tbody></table></div></article>
+<article class="lesson reveal" id="metodos"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 02</span><h2>map, filter y reduce</h2></div><p>Métodos funcionales para transformar datos sin bucles manuales. No modifican el array original: devuelven uno nuevo o un valor.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>metodos.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">const</span> precios = [<span class="n">10</span>, <span class="n">25</span>, <span class="n">40</span>, <span class="n">5</span>];
+
+<span class="k">const</span> dobles  = precios.<span class="f">map</span>(p =&gt; p * <span class="n">2</span>);          <span class="c">// transforma</span>
+<span class="k">const</span> caros   = precios.<span class="f">filter</span>(p =&gt; p &gt; <span class="n">20</span>);      <span class="c">// selecciona</span>
+<span class="k">const</span> total   = precios.<span class="f">reduce</span>((acc, p) =&gt; acc + p, <span class="n">0</span>);  <span class="c">// acumula</span>
+<span class="k">const</span> primero = precios.<span class="f">find</span>(p =&gt; p &gt; <span class="n">20</span>);        <span class="c">// primer match</span>
+
+<span class="p">console</span>.<span class="f">log</span>(dobles);
+<span class="p">console</span>.<span class="f">log</span>(caros);
+<span class="p">console</span>.<span class="f">log</span>(total);
+<span class="p">console</span>.<span class="f">log</span>(primero);</code></pre></div><div class="console-out"><b>Consola</b>[20, 50, 80, 10]<br/>[25, 40]<br/>80<br/>25</div><div class="type-grid"><div class="type-card"><span class="label">map</span><h4>Transforma</h4><p>Devuelve un array del mismo tamaño.</p></div><div class="type-card"><span class="label">filter</span><h4>Filtra</h4><p>Devuelve solo los que cumplen la condición.</p></div><div class="type-card"><span class="label">reduce</span><h4>Acumula</h4><p>Reduce todo el array a un solo valor.</p></div></div></article>
+<article class="lesson reveal" id="objetos"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 03</span><h2>Objetos como colecciones</h2></div><p>Los objetos guardan datos con nombre. JavaScript ofrece utilidades para leerlos, copiarlos y extraer sus partes.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>objetos.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">const</span> curso = { titulo: <span class="s">"JavaScript"</span>, horas: <span class="n">40</span>, nivel: <span class="s">"Experto"</span> };
+
+<span class="p">console</span>.<span class="f">log</span>(<span class="p">Object</span>.<span class="f">keys</span>(curso));
+<span class="p">console</span>.<span class="f">log</span>(<span class="p">Object</span>.<span class="f">values</span>(curso));
+
+<span class="k">const</span> { titulo, horas } = curso;        <span class="c">// desestructuración</span>
+<span class="k">const</span> copia = { ...<span class="p">curso</span>, horas: <span class="n">60</span> };  <span class="c">// spread: copia con cambios</span>
+
+<span class="p">console</span>.<span class="f">log</span>(titulo, horas, copia.<span class="p">horas</span>);</code></pre></div><div class="console-out"><b>Consola</b>["titulo", "horas", "nivel"]<br/>["JavaScript", 40, "Experto"]<br/>JavaScript 40 60</div></article>
+<article class="lesson reveal" id="map-set"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 04</span><h2>Map y Set</h2></div><p><code>Set</code> guarda valores únicos, sin repetidos. <code>Map</code> guarda pares clave-valor donde la clave puede ser de cualquier tipo.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>map-set.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">const</span> unicos = <span class="k">new</span> <span class="p">Set</span>([<span class="n">1</span>, <span class="n">2</span>, <span class="n">2</span>, <span class="n">3</span>, <span class="n">3</span>, <span class="n">3</span>]);
+<span class="p">console</span>.<span class="f">log</span>(unicos);
+<span class="p">console</span>.<span class="f">log</span>(unicos.<span class="p">size</span>);
+
+<span class="k">const</span> edades = <span class="k">new</span> <span class="p">Map</span>();
+edades.<span class="f">set</span>(<span class="s">"Ana"</span>, <span class="n">22</span>);
+edades.<span class="f">set</span>(<span class="s">"Luis"</span>, <span class="n">30</span>);
+
+<span class="p">console</span>.<span class="f">log</span>(edades.<span class="f">get</span>(<span class="s">"Ana"</span>));
+<span class="p">console</span>.<span class="f">log</span>(edades.<span class="f">has</span>(<span class="s">"Pedro"</span>));</code></pre></div><div class="console-out"><b>Consola</b>Set(3) {1, 2, 3}<br/>3<br/>22<br/>false</div><div class="callout"><b>Truco</b><p>Para quitar repetidos de un array: <code>[...new Set(lista)]</code>.</p></div></article>
+
+            <nav class="pager" aria-label="Navegación entre módulos">
+              <a href="funciones.html">
+                <span class="wm-cap">← Módulo anterior</span>
+                <span class="wm-title">05 · Funciones</span>
+              </a>
+              <a class="next" href="index.html#modulos">
+                <span class="wm-cap">Volver →</span>
+                <span class="wm-title">Temario del curso</span>
+              </a>
+            </nav>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div><a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span></div>
+          <p>Curso completo de JavaScripts de Cero a Experto siguiendo los cursos realizados por Danny Jimenez.</p>
+        </div>
+        <div><h4>📌 Sintaxis</h4><ul>
+          <li><a href="work.html#comentarios">Comentarios</a></li><li><a href="work.html#tipos-de-datos">Tipos de datos</a></li>
+          <li><a href="work.html#objetos">Tipos de dato objeto</a></li><li><a href="work.html#declaracion">Declaración y Asignación</a></li></ul></div>
+        <div><h4>📌 Operadores</h4><ul>
+          <li><a href="operadores.html#aritmeticos">Operadores aritméticos</a></li><li><a href="operadores.html#asignacion">Operadores de asignación</a></li>
+          <li><a href="operadores.html#logicos">Operadores Lógicos</a></li><li><a href="operadores.html#comparacion">Operadores de comparación</a></li></ul></div>
+        <div><h4>📌 Condicionales</h4><ul>
+          <li><a href="condicionales.html#if-else">If Else</a></li><li><a href="condicionales.html#switch">Switch</a></li>
+          <li><a href="condicionales.html#else-if">If Else If</a></li><li><a href="ciclos.html#colecciones">ForEach</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Danny Jiménez · Todos los derechos reservados · Cúa, Venezuela</p>
+        <div class="footer-meta-links"><a href="ciclos.html">Ciclos</a><a href="funciones.html">Funciones</a><a href="colecciones.html">Colecciones de datos</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+
+  <!-- Copiar código + resaltar la lección visible en el índice -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const code = btn.closest('.code-block').querySelector('pre').innerText;
+          try { await navigator.clipboard.writeText(code); btn.textContent = '¡Copiado!'; }
+          catch { btn.textContent = 'Error'; }
+          setTimeout(() => (btn.textContent = 'Copiar'), 1800);
+        });
+      });
+
+      const links = document.querySelectorAll('.toc a');
+      const lessons = Array.from(links).map(a => document.querySelector(a.getAttribute('href')));
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (e.isIntersecting) links.forEach(a => a.classList.toggle('is-current', a.getAttribute('href') === '#' + e.target.id));
+          });
+        }, { rootMargin: '-30% 0px -60% 0px' });
+        lessons.forEach(l => l && io.observe(l));
+      }
+    });
+  </script>
+</body>
+</html>

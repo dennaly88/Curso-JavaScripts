@@ -1,0 +1,182 @@
+<!-----------------------------------------------------------------------------------------------------------|
+| NOMBRE    :  DANNY JOSE JIMENEZ GUTIERREZ                                                                  |
+| CURSO     :  JAVASCRIPT · DESARROLLADOR WEB · MIRANDA , CUA  2026                                          |
+| PÁGINA    :  MÓDULO 04 · Ciclos y Bucles                                                                    |
+------------------------------------------------------------------------------------------------------------>
+
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Ciclos y Bucles | JavaScripts · Danny Jimenez</title>
+  <meta name="description" content="Módulo 04 de JavaScript: for, while, do while, for of, for in, forEach, break y continue."/>
+  <link rel="icon" type="image/png" href="assets/img/images.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter+Tight:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+   <header class="site-header">
+    <div class="container container--wide">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span>
+        <div class="nav-links" role="navigation">
+          <a href="index.html">Inicio</a>
+          <a href="work.html">Sintaxis</a>
+          <a href="operadores.html">Operadores</a>
+          <a href="condicionales.html">Condicionales</a>
+          <a href="ciclos.html">Ciclos</a>
+          <a href="funciones.html">Funciones</a>
+          <a href="colecciones.html">Colecciones de datos</a>
+          </div>
+        <div class="nav-cta-row">
+          <a href="temario.html" class="btn btn--ghost btn--lg">Temario
+            <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span aria-hidden="true"></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container container--wide">
+        <div class="crumbs"><a href="index.html">Inicio</a> / <span>Módulo 04 · Ciclos y Bucles</span></div>
+        <h1 class="page-title">Ciclos <span class="lime">y bucles.</span></h1>
+        <p class="lede">Los ciclos repiten instrucciones sin escribirlas varias veces. Son la herramienta para recorrer listas, contar y procesar datos.</p>
+        <div class="chip-row"><span class="chip"><b>5</b> lecciones</span><span class="chip"><b>for</b> while · do while</span><span class="chip"><b>forEach</b> for…of · for…in</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container container--wide">
+        <div class="lesson-layout">
+
+          <aside class="toc" aria-label="Contenido de la página">
+            <span class="label">En esta página</span>
+            <ol><li><a href="#for">For</a></li><li><a href="#while">While</a></li><li><a href="#do-while">Do while</a></li><li><a href="#colecciones">Recorrer datos</a></li><li><a href="#control">Break y continue</a></li></ol>
+          </aside>
+
+          <div class="lessons">
+
+<article class="lesson reveal" id="for"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 01</span><h2>Ciclo for</h2></div><p>Úsalo cuando sabes cuántas veces repetir. Tiene tres partes: inicio, condición y avance.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>for.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">for</span> (<span class="k">let</span> i = <span class="n">1</span>; i &lt;= <span class="n">5</span>; i++) {
+  <span class="p">console</span>.<span class="f">log</span>(<span class="s">"Vuelta "</span> + i);
+}
+
+<span class="c">// Tabla del 3</span>
+<span class="k">for</span> (<span class="k">let</span> n = <span class="n">1</span>; n &lt;= <span class="n">5</span>; n++) {
+  <span class="p">console</span>.<span class="f">log</span>(<span class="s">`3 x ${n} = ${3 * n}`</span>);
+}</code></pre></div><div class="console-out"><b>Consola</b>Vuelta 1<br/>…<br/>Vuelta 5<br/>3 x 1 = 3<br/>…<br/>3 x 5 = 15</div></article>
+<article class="lesson reveal" id="while"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 02</span><h2>Ciclo while</h2></div><p>Repite mientras la condición sea verdadera. Es ideal cuando no sabes cuántas vueltas harás. Asegúrate de que la condición cambie, o el ciclo será infinito.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>while.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">let</span> energia = <span class="n">3</span>;
+
+<span class="k">while</span> (energia &gt; <span class="n">0</span>) {
+  <span class="p">console</span>.<span class="f">log</span>(<span class="s">"Energía:"</span>, energia);
+  energia--;
+}
+
+<span class="p">console</span>.<span class="f">log</span>(<span class="s">"Sin energía"</span>);</code></pre></div><div class="console-out"><b>Consola</b>Energía: 3<br/>Energía: 2<br/>Energía: 1<br/>Sin energía</div></article>
+<article class="lesson reveal" id="do-while"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 03</span><h2>Ciclo do while</h2></div><p>Igual que <code>while</code>, pero revisa la condición <strong>al final</strong>, así que el bloque se ejecuta al menos una vez.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>do-while.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">let</span> intento = <span class="n">10</span>;
+
+<span class="k">do</span> {
+  <span class="p">console</span>.<span class="f">log</span>(<span class="s">"Se ejecuta al menos una vez"</span>);
+  intento++;
+} <span class="k">while</span> (intento &lt; <span class="n">5</span>);</code></pre></div><div class="console-out"><b>Consola</b>Se ejecuta al menos una vez</div></article>
+<article class="lesson reveal" id="colecciones"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 04</span><h2>for…of, for…in y forEach</h2></div><p>Tres formas modernas de recorrer colecciones sin manejar índices manualmente.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>recorrer.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">const</span> frutas = [<span class="s">"pera"</span>, <span class="s">"uva"</span>, <span class="s">"mango"</span>];
+
+<span class="k">for</span> (<span class="k">const</span> fruta <span class="k">of</span> frutas) {   <span class="c">// valores de un array</span>
+  <span class="p">console</span>.<span class="f">log</span>(fruta);
+}
+
+frutas.<span class="f">forEach</span>((fruta, i) =&gt; {  <span class="c">// valor e índice</span>
+  <span class="p">console</span>.<span class="f">log</span>(i, fruta);
+});
+
+<span class="k">const</span> persona = { nombre: <span class="s">"Ana"</span>, edad: <span class="n">22</span> };
+<span class="k">for</span> (<span class="k">const</span> clave <span class="k">in</span> persona) {  <span class="c">// claves de un objeto</span>
+  <span class="p">console</span>.<span class="f">log</span>(clave, persona[clave]);
+}</code></pre></div><div class="console-out"><b>Consola</b>pera<br/>uva<br/>mango<br/>0 pera<br/>1 uva<br/>2 mango<br/>nombre Ana<br/>edad 22</div><div class="type-grid"><div class="type-card"><span class="label">for…of</span><h4>Valores</h4><p>Recorre arrays, strings, Map y Set.</p></div><div class="type-card"><span class="label">for…in</span><h4>Claves</h4><p>Recorre las propiedades de un objeto.</p></div><div class="type-card"><span class="label">forEach</span><h4>Método</h4><p>Ejecuta una función por cada elemento del array.</p></div></div></article>
+<article class="lesson reveal" id="control"><div class="lesson-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Lección 05</span><h2>Break y continue</h2></div><p><code>break</code> termina el ciclo por completo; <code>continue</code> salta a la siguiente vuelta.</p><div class="code-block"><div class="code-bar"><span style="display:inline-flex;align-items:center"><span class="dots"><i></i><i></i><i></i></span>control.js</span><button class="copy-btn" type="button">Copiar</button></div><pre><code><span class="k">for</span> (<span class="k">let</span> i = <span class="n">1</span>; i &lt;= <span class="n">10</span>; i++) {
+  <span class="k">if</span> (i === <span class="n">3</span>) <span class="k">continue</span>;   <span class="c">// salta el 3</span>
+  <span class="k">if</span> (i === <span class="n">6</span>) <span class="k">break</span>;      <span class="c">// termina el ciclo</span>
+  <span class="p">console</span>.<span class="f">log</span>(i);
+}</code></pre></div><div class="console-out"><b>Consola</b>1<br/>2<br/>4<br/>5</div></article>
+
+            <nav class="pager" aria-label="Navegación entre módulos">
+              <a href="condicionales.html">
+                <span class="wm-cap">← Módulo anterior</span>
+                <span class="wm-title">03 · Condicionales</span>
+              </a>
+              <a class="next" href="funciones.html">
+                <span class="wm-cap">Siguiente módulo →</span>
+                <span class="wm-title">05 · Funciones</span>
+              </a>
+            </nav>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div><a class="brand" href="index.html"><img src="assets/img/images.png" alt="" style="width: 40px; height: auto;" /></a><span class="texto-elegante">JavaScripts</span></div>
+          <p>Curso completo de JavaScripts de Cero a Experto siguiendo los cursos realizados por Danny Jimenez.</p>
+        </div>
+        <div><h4>📌 Sintaxis</h4><ul>
+          <li><a href="work.html#comentarios">Comentarios</a></li><li><a href="work.html#tipos-de-datos">Tipos de datos</a></li>
+          <li><a href="work.html#objetos">Tipos de dato objeto</a></li><li><a href="work.html#declaracion">Declaración y Asignación</a></li></ul></div>
+        <div><h4>📌 Operadores</h4><ul>
+          <li><a href="operadores.html#aritmeticos">Operadores aritméticos</a></li><li><a href="operadores.html#asignacion">Operadores de asignación</a></li>
+          <li><a href="operadores.html#logicos">Operadores Lógicos</a></li><li><a href="operadores.html#comparacion">Operadores de comparación</a></li></ul></div>
+        <div><h4>📌 Condicionales</h4><ul>
+          <li><a href="condicionales.html#if-else">If Else</a></li><li><a href="condicionales.html#switch">Switch</a></li>
+          <li><a href="condicionales.html#else-if">If Else If</a></li><li><a href="ciclos.html#colecciones">ForEach</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Danny Jiménez · Todos los derechos reservados · Cúa, Venezuela</p>
+        <div class="footer-meta-links"><a href="ciclos.html">Ciclos</a><a href="funciones.html">Funciones</a><a href="colecciones.html">Colecciones de datos</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+
+  <!-- Copiar código + resaltar la lección visible en el índice -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const code = btn.closest('.code-block').querySelector('pre').innerText;
+          try { await navigator.clipboard.writeText(code); btn.textContent = '¡Copiado!'; }
+          catch { btn.textContent = 'Error'; }
+          setTimeout(() => (btn.textContent = 'Copiar'), 1800);
+        });
+      });
+
+      const links = document.querySelectorAll('.toc a');
+      const lessons = Array.from(links).map(a => document.querySelector(a.getAttribute('href')));
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if (e.isIntersecting) links.forEach(a => a.classList.toggle('is-current', a.getAttribute('href') === '#' + e.target.id));
+          });
+        }, { rootMargin: '-30% 0px -60% 0px' });
+        lessons.forEach(l => l && io.observe(l));
+      }
+    });
+  </script>
+</body>
+</html>
