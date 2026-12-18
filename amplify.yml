@@ -3,16 +3,15 @@
 version: 1
 frontend:
   phases:
-    preBuild:
-      commands:
-        - npm install
     build:
       commands:
-        - npm run build
+        - mkdir -p dist
+        - cp -r index.html css js images fonts Temas dist/ 2>/dev/null || true
   artifacts:
     baseDirectory: dist
     files:
       - '**/*'
+
 
 
 
