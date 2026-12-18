@@ -1,3 +1,8 @@
-"scripts": {
-  "build": "node -e \"const fs=require('fs');const path=require('path');const out='dist';fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});for(const f of fs.readdirSync('.')){if(!['dist','node_modules','.git'].includes(f)){fs.cpSync(f,path.join(out,f),{recursive:true});}}\""
+{
+  "name": "curso-javascripts",
+  "version": "1.0.0",
+  "description": "Curso de JavaScript",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs');const path=require('path');const out='dist';fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});for(const f of fs.readdirSync('.')){if(!['dist','node_modules','.git'].includes(f)){fs.cpSync(f,path.join(out,f),{recursive:true});}}\""
+  }
 }
