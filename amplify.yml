@@ -3,13 +3,18 @@
 version: 1
 frontend:
   phases:
+    preBuild:
+      commands:
+        - npm install
     build:
       commands:
-        - echo "Publicando sitio estatico"
+        - npm run build
   artifacts:
     baseDirectory: dist
     files:
       - '**/*'
   cache:
-    paths: []
+    paths:
+      - node_modules/**/*
+
 
