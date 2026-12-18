@@ -2,6 +2,6 @@
   "name": "curso-javascripts",
   "version": "1.0.0",
   "scripts": {
-    "build": "echo sitio estatico"
+    "build": "mkdir -p dist && find . -maxdepth 1 ! -name . ! -name dist ! -name node_modules ! -name .git -exec cp -r {} dist/ \\;"
   }
 }
