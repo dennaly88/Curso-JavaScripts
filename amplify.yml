@@ -1,11 +1,15 @@
 
+
 version: 1
 frontend:
   phases:
     build:
       commands:
-        - echo "Sitio estatico sin build"
+        - echo "Publicando sitio estatico"
   artifacts:
-    baseDirectory: /
+    baseDirectory: dist
     files:
       - '**/*'
+  cache:
+    paths: []
+
